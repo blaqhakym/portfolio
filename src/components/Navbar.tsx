@@ -1,6 +1,7 @@
 import { cn } from "@/lib/utils";
-import { Menu, X } from "lucide-react";
+import { FaX } from "react-icons/fa6";
 import { useEffect, useState } from "react";
+import { IoMenu } from "react-icons/io5";
 
 const navItems = [
   { name: "Home", href: "#hero" },
@@ -35,8 +36,7 @@ export const Navbar = () => {
           href="#hero"
         >
           <span className="relative z-10">
-            <span className="text-glow text-foreground"> PedroTech </span>{" "}
-            Portfolio
+            <span className="text-glow text-foreground"> Hakym </span> Portfolio
           </span>
         </a>
 
@@ -60,7 +60,7 @@ export const Navbar = () => {
           className="md:hidden p-2 text-foreground z-50"
           aria-label={isMenuOpen ? "Close Menu" : "Open Menu"}
         >
-          {isMenuOpen ? <X size={24} /> : <Menu size={24} />}{" "}
+          {isMenuOpen ? <FaX size={24} /> : <IoMenu size={24} />}{" "}
         </button>
 
         <div

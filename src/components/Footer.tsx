@@ -1,4 +1,4 @@
-import { ArrowUp } from "lucide-react";
+import { FaArrowUp } from "react-icons/fa6";
 
 export const Footer = () => {
   return (
@@ -6,13 +6,13 @@ export const Footer = () => {
       {" "}
       <p className="text-sm text-muted-foreground">
         {" "}
-        &copy; {new Date().getFullYear()} Pedrotech.co. All rights reserved.
+        &copy; {new Date().getFullYear()} Hakym. All rights reserved.
       </p>
       <a
         href="#hero"
         className="p-2 rounded-full bg-primary/10 hover:bg-primary/20 text-primary transition-colors"
       >
-        <ArrowUp size={20} />
+        <FaArrowUp size={20} />
       </a>
     </footer>
   );

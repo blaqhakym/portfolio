@@ -1,4 +1,4 @@
-import { ArrowRight, ExternalLink, Github } from "lucide-react";
+import { FaArrowRight, FaGithub, FaLink } from "react-icons/fa6";
 
 const projects = [
   {
@@ -80,14 +80,14 @@ export const ProjectsSection = () => {
                       target="_blank"
                       className="text-foreground/80 hover:text-primary transition-colors duration-300"
                     >
-                      <ExternalLink size={20} />
+                      <FaLink size={20} />
                     </a>
                     <a
                       href={project.githubUrl}
                       target="_blank"
                       className="text-foreground/80 hover:text-primary transition-colors duration-300"
                     >
-                      <Github size={20} />
+                      <FaGithub size={20} />
                     </a>
                   </div>
                 </div>
@@ -100,9 +100,9 @@ export const ProjectsSection = () => {
           <a
             className="cosmic-button w-fit flex items-center mx-auto gap-2"
             target="_blank"
-            href="https://github.com/machadop1407"
+            href="https://github.com/blaqhakym"
           >
-            Check My Github <ArrowRight size={16} />
+            Check My Github <FaArrowRight size={16} />
           </a>
         </div>
       </div>
